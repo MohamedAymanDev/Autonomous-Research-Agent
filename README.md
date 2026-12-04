@@ -1,4 +1,4 @@
-# Autonomous-Research-Agent# 🔬 Autonomous Research Agent
+# 🔬 Autonomous Research Agent
 
 An autonomous AI research agent built with **LangChain, LangGraph, and Groq**, following the **ReAct (Reasoning + Acting) framework** to conduct research, retrieve information from multiple sources, analyze findings, and generate structured research reports.
 
