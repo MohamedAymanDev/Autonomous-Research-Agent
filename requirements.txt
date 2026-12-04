@@ -1,0 +1,15 @@
+# LangChain Framework
+langchain
+langchain-community
+langchain-groq
+langchain-tavily
+
+# Agent Orchestration
+langgraph
+
+# Research Tools
+wikipedia
+arxiv<4
+
+# Environment Variables
+python-dotenv
