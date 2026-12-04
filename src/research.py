@@ -66,6 +66,7 @@ def run_research(query: str):
 
                 # Agent Messages
                 if msg.type == "ai":
+                    print(f"\n[DEBUG AI MESSAGE]: {msg!r}")
 
                     for tool_call in msg.tool_calls:
                         print(
@@ -80,17 +81,20 @@ def run_research(query: str):
 
                 # Tool Results
                 elif msg.type == "tool":
+                    print(f"\n[Tool Result: {msg.name}]")
+                    print(msg.content)
 
-                    print(
-                        f"\n[Tool Result: {msg.name}] "
-                        f"{len(msg.content)} characters received"
-                    )
+                    # print(
+                    #     f"\n[Tool Result: {msg.name}] "
+                    #     f"{len(msg.content)} characters received"
+                    # )
 
     except GraphRecursionError:
         print(
             "\nAgent reached the maximum execution limit. "
             "Try a simpler research question."
         )
+        final_response = ""
 
     # Display Final Report
     print("\n" + "=" * 70)
